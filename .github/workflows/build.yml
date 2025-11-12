@@ -48,7 +48,7 @@ jobs:
           mka bacon
 
       - name: Upload ROM zip
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: ROM
           path: ~/android/lineage/out/target/product/apollo/*.zip
